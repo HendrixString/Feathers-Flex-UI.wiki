@@ -202,6 +202,10 @@ layout options. great for dynamic splash screens
 * utilities
   * Serialization, Bitmap, Calendar and more utilities
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=MCp_mLN_W94
+" target="_blank"><img src="http://img.youtube.com/vi/MCp_mLN_W94/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
 <a href="https://youtu.be/MCp_mLN_W94" rel="some text">![Foo(http://img.youtube.com/vi/MCp_mLN_W94/mqdefault.jpg)]</a>
 ![[Foo](http://img.youtube.com/vi/MCp_mLN_W94/mqdefault.jpg)](https://youtu.be/MCp_mLN_W94)
 [demo video](https://youtu.be/MCp_mLN_W94)
