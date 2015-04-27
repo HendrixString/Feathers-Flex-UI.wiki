@@ -13,7 +13,7 @@ to your project, or import to your IDE of choice such as `Flash Builder 4.7`. We
 reliazation through factory classes.
 - packed with `Hendrix Collection` for standard data structures.
 - support for `Bidirectional Bitmap fonts`.
-- packed with a vast amount of tested components.
+- packed with a vast amount of tested code in realife projects.
 - completely free for use
 
 ### Introduction
@@ -34,9 +34,9 @@ properties:
 * `id` - identifier
 * `backgroundSkin` - a skin for background
 
-##### Example
+##### Examples
 1. a drawer with two number pickers. the layout is done automatically. saves ton of
-lyout code that usually goes into `draw()` method
+layout code that usually goes into `draw()` method
 ```
 override protected function initialize():void
 {
@@ -126,6 +126,24 @@ private function onGfxLoaded($obj:Object = null):void
   img.source         = "main::ssMain.icon_love";
   
   var btn:FlexButton = CompsFactory.newButton("avatar::sprite.btn_down", "avatar::sprite.btn_up", btnDate_onTriggered, null, null, false, null, true) as FlexButton;      
+}
+
+```
+
+3. Splash Screen. based on flash Sprite and not on Stage3D, since it is inited before stage3d
+
+```
+public function startSplash(flashSpriteParent:flash.display.DisplayObjectContainer):void
+{
+  _appSplash              = new BitmapLayersComposer(flashSpriteParent);
+
+  _appSplash.dataProvider = Vector.<Object>([
+    {id:"1",  src: SEmbeddedAssets.bm_splash_BG_,     percentWidth: 100,  percentHeight: 100, scaleMode: BitmapLayersComposer.SCALEMODE_STRECTH,    bottom: NaN, top:NaN, left:NaN ,right:NaN, horizontalCenter:0, verticalCenter:0},
+    {id:"2",  src: "app/logos/bm_splash_logo1.png",   percentWidth: 75,   percentHeight: 100, scaleMode: BitmapLayersComposer.SCALEMODE_LETTERBOX,  bottom: NaN, top:NaN, left:NaN ,right:NaN, horizontalCenter:0, verticalCenter:-40},
+    {id:"3",  src: "app/logos/bm_splash_logo2.png",   percentWidth: 60,   percentHeight: NaN, scaleMode: BitmapLayersComposer.SCALEMODE_LETTERBOX,  bottom: 44, top:NaN,  left:NaN ,right:NaN, horizontalCenter:0, verticalCenter:NaN}
+  ]);
+
+  _appSplash.start();
 }
 
 ```
