@@ -8,12 +8,20 @@ to your project, or import to your IDE of choice such as `Flash Builder 4.7`. We
 `Starling 1.5` and `Feathers 2` and at least version 15 of `Adobe AIR SDK`.
 
 ## Features
-### UI
+- flexible ui components will save you tons of code for layout purposes.
+- packed with Hendrix GfxManager and a content manager for managing assets packages. seamless texture
+reliazation through factory classes.
+- packed with Hendrix Collection for standard data structures.
+- support for Bidirectional Bitmap fonts.
+- packed with a vast amount of tested components.
+- completely free for use
+
+### Introduction
 
 Every component is a `FlexComp` object, every flexible component has the following
 properties:
-* `percentWidth` - the width percentage of the control based on it's parent( or relativeCalcWidthParent) 
-* `percentHeight` - the height percentage of the control based on it's parent( or relativeCalcHeightParent) 
+* `percentWidth` - the width percentage of the control based on it's parent( or `relativeCalcWidthParent`) 
+* `percentHeight` - the height percentage of the control based on it's parent( or `relativeCalcHeightParent`) 
 * `top, bottom, left, right` - the margin in exact pixels
 * `topPercentHeight, bottomPercentHeight` - the margin based on percentages of parent height 
 * `leftPercentWidth, rightPercentWidth` - the margin based on percentages of parent width
@@ -25,6 +33,8 @@ properties:
 * `isSensitiveToParent` - should the control be sensitive to his parent changes
 * `id` - identifier
 * `backgroundSkin` - a skin for background
+
+### UI
 
 - a full set of core flexible components
   * `FlexLabel` resizes font size according to width/height.
