@@ -5,7 +5,7 @@
 ## How to use
 simply fork or download the project, you can also download the binary itself and link it
 to your project, or import to your IDE of choice such as `Flash Builder 4.7`. We support
-`Starling 1.5` and `Feathers 2` and at least version 15 of `Adobe AIR SDK`.
+`Starling 1.5` and `Feathers 2` and at least version 15 of `Adobe AIR SDK` is recommended.
 
 ## Features
 - flexible ui components will save you tons of code for layout purposes.
@@ -35,7 +35,8 @@ properties:
 * `backgroundSkin` - a skin for background
 
 ##### Example
-1. a drawer with two number pickers. 
+1. a drawer with two number pickers. the layout is done automatically. saves ton of
+lyout code that usually goes into `draw()` method
 ```
 override protected function initialize():void
 {
@@ -87,6 +88,46 @@ override protected function initialize():void
 
   addChild(drawerTime)
 }
+```
+
+2. loading packages.
+for complete usage learning of the `GfxManager`, consult it's own repository, or the source
+
+```
+private function loadGfxPacks():void
+{
+  gfxManager                                     = GfxManager.instance;
+
+  var mrpMain:  GfxPackage                        = gfxManager.addOrGetContentPackage("main") as GfxPackage;
+  
+  mrpMain.loadTexturesAutomatically               = true;
+  mrpMain.enqueue("assets/packages/general/spinner.png",  "spinner",    LocalResource.TYPE_BITMAP);
+  // texture atlas
+  mrpMain.enqueue("assets/packages/main/ssMain.png",      "ssMain",     LocalResource.TYPE_BITMAP);
+  mrpMain.enqueue("assets/packages/main/ssMain.xml",      "ssMainXML",  LocalResource.TYPE_XML);
+  // texture atlas
+  mrpMain.enqueue("assets/packages/main/quickIcons.png",  "quickIcons");
+  mrpMain.enqueue("assets/packages/main/quickIcons.xml",  "quickIconsXML");
+  
+  var mrpAvatarSelect:GfxPackage                  = gfxManager.addOrGetContentPackage("avatar") as GfxPackage;
+  
+  mrpAvatarSelect.loadTexturesAutomatically       = true;
+  mrpAvatarSelect.enqueue("assets/packages/avatarSelection/sprite.png", "sprite");
+  mrpAvatarSelect.enqueue("assets/packages/avatarSelection/sprite.xml", "spriteXML");
+
+  gfxManager.loadPackages("*", onGfxLoaded);
+}
+
+private function onGfxLoaded($obj:Object = null):void
+{
+  ready();
+  
+  var img:FlexImage  = new FlexImage();
+  img.source         = "main::ssMain.icon_love";
+  
+  var btn:FlexButton = CompsFactory.newButton("avatar::sprite.btn_down", "avatar::sprite.btn_up", btnDate_onTriggered, null, null, false, null, true) as FlexButton;      
+}
+
 ```
 
 ### UI Breakdown
