@@ -9,10 +9,10 @@ to your project, or import to your IDE of choice such as `Flash Builder 4.7`. We
 
 ## Features
 - flexible ui components will save you tons of code for layout purposes.
-- packed with Hendrix GfxManager and a content manager for managing assets packages. seamless texture
+- packed with `Hendrix GfxManager` and a content manager for managing assets packages. seamless texture
 reliazation through factory classes.
-- packed with Hendrix Collection for standard data structures.
-- support for Bidirectional Bitmap fonts.
+- packed with `Hendrix Collection` for standard data structures.
+- support for `Bidirectional Bitmap fonts`.
 - packed with a vast amount of tested components.
 - completely free for use
 
@@ -34,7 +34,12 @@ properties:
 * `id` - identifier
 * `backgroundSkin` - a skin for background
 
-### UI
+##### Example
+```
+int a =0
+```
+
+### UI Breakdown
 
 - a full set of core flexible components
   * `FlexLabel` resizes font size according to width/height.
