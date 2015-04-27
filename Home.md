@@ -13,12 +13,9 @@ to your project, or import to your IDE of choice such as `Flash Builder 4.7`. We
   * `FlexImage`
   * `FlexButton`
   * `FlexQuad`
-  * `FlexList`, LabelList, SnapList, LazyList, MagnifyList
+  * `FlexList`
   * `FlexTextInput`
   * `DynamicTextInput`
-  * `FlexList`
-  * `FlexList`
-  * `FlexList`
 - a set of layout flexible components
   * `ActionBar`
   * `HGroup`
@@ -39,3 +36,10 @@ to your project, or import to your IDE of choice such as `Flash Builder 4.7`. We
   * `NumberPicker`
   * `AnimatedControl`
   * `FlexPageIndicator`
+  * `LabelList`
+  * `SnapList`
+  * `MagnifyList`
+  * `LazyList`
+  * `MainWindow`
+  * `HamMainWindow`
+  * `AudioNote`
