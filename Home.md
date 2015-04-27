@@ -35,54 +35,58 @@ properties:
 * `backgroundSkin` - a skin for background
 
 ##### Example
+1. a drawer with two number pickers. 
 ```
-var hgTimer:    HGroup                            = new HGroup();
-var nPicker1:   NumberPicker                      = new NumberPicker();
-var nPicker2:   NumberPicker                      = new NumberPicker();
-var img:        FlexImage                         = new FlexImage();
-var drawerTime: PullDrawer                        = new PullDrawer();
+override protected function initialize():void
+{
+  var hgTimer:    HGroup                            = new HGroup();
+  var nPicker1:   NumberPicker                      = new NumberPicker();
+  var nPicker2:   NumberPicker                      = new NumberPicker();
+  var img:        FlexImage                         = new FlexImage();
+  var drawerTime: PullDrawer                        = new PullDrawer();
 
-hgTimer.gapPercentWidth                           = 0;
-hgTimer.percentWidth                              = 99;
-hgTimer.percentHeight                             = 20;
-hgTimer.horizontalCenter                          = 0;
-hgTimer.horizontalAlign                           = HorizontalLayout.HORIZONTAL_ALIGN_CENTER;
-hgTimer.verticalAlign                             = VerticalLayout.VERTICAL_ALIGN_MIDDLE;
-hgTimer.relativeCalcWidthParent                   = this;
-hgTimer.relativeCalcHeightParent                  = this;
-hgTimer.gapPercentWidth                           = 2;
-hgTimer.padding = 20;
+  hgTimer.gapPercentWidth                           = 0;
+  hgTimer.percentWidth                              = 99;
+  hgTimer.percentHeight                             = 20;
+  hgTimer.horizontalCenter                          = 0;
+  hgTimer.horizontalAlign                           = HorizontalLayout.HORIZONTAL_ALIGN_CENTER;
+  hgTimer.verticalAlign                             = VerticalLayout.VERTICAL_ALIGN_MIDDLE;
+  hgTimer.relativeCalcWidthParent                   = this;
+  hgTimer.relativeCalcHeightParent                  = this;
+  hgTimer.gapPercentWidth                           = 2;
+  hgTimer.padding = 20;
 
-nPicker1.buttonMinus                              = CompsFactory.newButton(SColors.PURPLE, SColors.PURPLE, null, null, null,false,"main::ssMain.icon_minus",true,"center",true) as FlexButton;
-nPicker1.buttonPlus                               = CompsFactory.newButton(SColors.PURPLE, SColors.PURPLE, null, null, null,false,"main::ssMain.icon_Add",true,"center",true) as FlexButton;
-nPicker1.buttonPercentHeight                      = 0.25;
-nPicker1.maxRange                                 = 24;
-nPicker1.onChange                                 = numberPicker_onChange;
+  nPicker1.buttonMinus                              = CompsFactory.newButton(SColors.PURPLE, SColors.PURPLE, null, null, null,false,"main::ssMain.icon_minus",true,"center",true) as FlexButton;
+  nPicker1.buttonPlus                               = CompsFactory.newButton(SColors.PURPLE, SColors.PURPLE, null, null, null,false,"main::ssMain.icon_Add",true,"center",true) as FlexButton;
+  nPicker1.buttonPercentHeight                      = 0.25;
+  nPicker1.maxRange                                 = 24;
+  nPicker1.onChange                                 = numberPicker_onChange;
 
-nPicker2.buttonMinus                              = CompsFactory.newButton(SColors.PURPLE, SColors.PURPLE, null, null, null,false,"main::ssMain.icon_minus",true,"center",true) as FlexButton;
-nPicker2.buttonPlus                               = CompsFactory.newButton(SColors.PURPLE, SColors.PURPLE, null, null, null,false,"main::ssMain.icon_Add",true,"center",true) as FlexButton;
-nPicker2.buttonPercentHeight                      = 0.25;
-nPicker2.maxRange                                 = 60;
-nPicker2.onChange                                 = numberPicker_onChange;
+  nPicker2.buttonMinus                              = CompsFactory.newButton(SColors.PURPLE, SColors.PURPLE, null, null, null,false,"main::ssMain.icon_minus",true,"center",true) as FlexButton;
+  nPicker2.buttonPlus                               = CompsFactory.newButton(SColors.PURPLE, SColors.PURPLE, null, null, null,false,"main::ssMain.icon_Add",true,"center",true) as FlexButton;
+  nPicker2.buttonPercentHeight                      = 0.25;
+  nPicker2.maxRange                                 = 60;
+  nPicker2.onChange                                 = numberPicker_onChange;
 
-img.source                                        = "main::ssMain.icon_:";
-img.percentHeight                                 = 50;
-img.scaleMode                                     = FlexImage.SCALEMODE_LETTERBOX;
+  img.source                                        = "main::ssMain.icon_:";
+  img.percentHeight                                 = 50;
+  img.scaleMode                                     = FlexImage.SCALEMODE_LETTERBOX;
 
-hgTimer.addChild(nPicker1);
-hgTimer.addChild(img);
-hgTimer.addChild(nPicker2);
+  hgTimer.addChild(nPicker1);
+  hgTimer.addChild(img);
+  hgTimer.addChild(nPicker2);
 
-// Drawer Timer
+  // Drawer Timer
 
-drawerTime.mainContent                            = new Quad(1,1,SColors.TILE_GREY,false);
-drawerTime.drawerContent                          = hgTimer;
-drawerTime.horizontalAlign                        = HorizontalLayout.HORIZONTAL_ALIGN_CENTER;
-drawerTime.drawerContentPercentWidth              = 100;
+  drawerTime.mainContent                            = new Quad(1,1,SColors.TILE_GREY,false);
+  drawerTime.drawerContent                          = hgTimer;
+  drawerTime.horizontalAlign                        = HorizontalLayout.HORIZONTAL_ALIGN_CENTER;
+  drawerTime.drawerContentPercentWidth              = 100;
 
-drawerTime.toggleDrawer()
+  drawerTime.toggleDrawer()
 
-addChild(drawerTime)
+  addChild(drawerTime)
+}
 ```
 
 ### UI Breakdown
