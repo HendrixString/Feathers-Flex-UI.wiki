@@ -30,9 +30,9 @@ to your project, or import to your IDE of choice such as `Flash Builder 4.7`. We
   * `PopupLoader`
 - a set of extended flexible components
   * `PullDrawer`
-  * `DatePicker
-  * `TimePicker
-  * `ZoomContainer
+  * `DatePicker`
+  * `TimePicker`
+  * `ZoomContainer`
   * `NumberPicker`
   * `AnimatedControl`
   * `FlexPageIndicator`
