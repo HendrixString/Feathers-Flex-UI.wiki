@@ -12,20 +12,19 @@ to your project, or import to your IDE of choice such as `Flash Builder 4.7`. We
 
 Every component is a `FlexComp` object, every flexible component has the following
 properties:
-* `percentWidth`
-* `percentHeight`
-* `top, bottom, left, right`
-* `topPercentHeight, bottomPercentHeight`
-* `leftPercentWidth, rightPercentWidth`
-* `horizontalCenter`
-* `verticalCenter`
-* `relativeCalcWidthParent`
-* `relativeCalcHeightParent`
-* `horizontalAlign`
-* `verticalAlign`
-* `isSensitiveToParent`
-* `id`
-* `backgroundSkin`
+* `percentWidth` - the width percentage of the control based on it's parent( or relativeCalcWidthParent) 
+* `percentHeight` - the height percentage of the control based on it's parent( or relativeCalcHeightParent) 
+* `top, bottom, left, right` - the margin in exact pixels
+* `topPercentHeight, bottomPercentHeight` - the margin based on percentages of parent height 
+* `leftPercentWidth, rightPercentWidth` - the margin based on percentages of parent width
+* `horizontalCenter` - how far is the control from being centered horizontally
+* `verticalCenter` - how far is the control from being centered vertically
+* `relativeCalcWidthParent` - you can change the parent on which percentage based layout
+* `relativeCalcHeightParent` - you can change the parent on which percentage based layout
+* `horizontalAlign`, `verticalAlign` - layout property for children layout alignment
+* `isSensitiveToParent` - should the control be sensitive to his parent changes
+* `id` - identifier
+* `backgroundSkin` - a skin for background
 
 - a full set of core flexible components
   * `FlexLabel`<br/>
@@ -43,10 +42,10 @@ a Flex comp Image container
 a responsive flex button, resizes both default icon and font's size.
 <ul><li>use <code>this.fontPercentHeight</code>
 <li>use <code>this.iconPercentHeight</code></ul>
-  * `FlexQuad`
-  * `FlexList`
-  * `FlexTextInput`
-  * `DynamicTextInput`
+  * `FlexQuad` - flex version of Quad
+  * `FlexList` - flex version of List
+  * `FlexTextInput` - flex version of TextInput
+  * `DynamicTextInput` - a realtime dynamic font sizing textinput to fit text in a frame
 
 - a set of layout flexible components
   * `ActionBar`
