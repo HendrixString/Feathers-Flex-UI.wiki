@@ -52,10 +52,6 @@ override protected function initialize():void
   hgTimer.horizontalCenter                          = 0;
   hgTimer.horizontalAlign                           = HorizontalLayout.HORIZONTAL_ALIGN_CENTER;
   hgTimer.verticalAlign                             = VerticalLayout.VERTICAL_ALIGN_MIDDLE;
-  hgTimer.relativeCalcWidthParent                   = this;
-  hgTimer.relativeCalcHeightParent                  = this;
-  hgTimer.gapPercentWidth                           = 2;
-  hgTimer.padding = 20;
 
   nPicker1.buttonMinus                              = CompsFactory.newButton(SColors.PURPLE, SColors.PURPLE, null, null, null,false,"main::ssMain.icon_minus",true,"center",true) as FlexButton;
   nPicker1.buttonPlus                               = CompsFactory.newButton(SColors.PURPLE, SColors.PURPLE, null, null, null,false,"main::ssMain.icon_Add",true,"center",true) as FlexButton;
