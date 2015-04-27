@@ -27,67 +27,57 @@ properties:
 * `backgroundSkin` - a skin for background
 
 - a full set of core flexible components
-  * `FlexLabel`<br/>
-resizes font size according to width/height. right now only supports single line labels.
-give it height, then <code>validate()</code> and you will get a label with font size according 
-to height and you will get new height and width.<br>
-  * `FlexImage`<br/>
-a Flex comp Image container
-<ul>
-<li>set <code>scaleMode</code> to <code>SCALEMODE_STRECTH, SCALEMODE_LETTERBOX, SCALEMODE_ZOOM, SCALEMODE_NONE</code></li>
-<li>set <code>_forceDisposeConcreteTexture</code> to control disposal of concrete textures</li>
-<li>set <code>source</code> to MrGfxManager package paths ala "packA::map", or disk path "../assets/a.png"</li>
-</ul>
-  * `FlexButton`
-a responsive flex button, resizes both default icon and font's size.
-<ul><li>use <code>this.fontPercentHeight</code>
-<li>use <code>this.iconPercentHeight</code></ul>
+  * `FlexLabel` resizes font size according to width/height.
+  * `FlexImage` supports three scale modes *STRECTH, LETTERBOX, ZOOM*
+  * `FlexButton` resizes both default icon and font's size.
   * `FlexQuad` - flex version of Quad
   * `FlexList` - flex version of List
   * `FlexTextInput` - flex version of TextInput
   * `DynamicTextInput` - a realtime dynamic font sizing textinput to fit text in a frame
 
 - a set of layout flexible components
-  * `ActionBar`
-  * `HGroup`
-  * `VGroup`
-  * `FlexTabBar`
-  * `FlexTabBarC`
+  * `ActionBar` a very lite Action Bar component packed with flex features
+  * `HGroup` robust horizontal layout
+  * `VGroup` robust vertical layout
+  * `FlexTabBar` a tab bar
+  * `FlexTabBarC` another version of tab bar
 
 - a set of dialog flexible components
-  * `DatePickerDialog`
-  * `TimePickerDialog`
-  * `Dialog`
-  * `WarningDialog`
-  * `PopupLoader`
+  * `DatePickerDialog` date picker dialog
+  * `TimePickerDialog` time picker dialog
+  * `DateAndTimePickerDialog` date and time picker dialog
+  * `Dialog` general dialog with provided content
+  * `WarningDialog` a warning dialog
+  * `PopupLoader` a dialog with loader animation
 
 - a set of extended flexible components
-  * `PullDrawer`
-  * `DatePicker`
-  * `TimePicker`
-  * `ZoomContainer`
-  * `NumberPicker`
-  * `AnimatedControl`
-  * `FlexPageIndicator`
-  * `LabelList`
-  * `SnapList`
-  * `MagnifyList`
-  * `LazyList`
-  * `MainWindow`
-  * `HamMainWindow`
-  * `AudioNote`
-  * `BitmapLayersComposer`
-  * `BidiTextField`
+  * `PullDrawer` - a drawer component
+  * `DatePicker` a date picker component
+  * `TimePicker` a time picker component
+  * `ZoomContainer` a zoomable sprite
+  * `NumberPicker` a number picker component
+  * `AnimatedControl` a copntainer that can perform vertical toggle aniamtion
+  * `FlexPageIndicator` flex page indication
+  * `SnapList` a list that snaps its closest item to the center
+  * `LabelList` a vertical snap list of numbers
+  * `MagnifyList` a horizontal snap list that magnifies it's content
+  * `LazyList` lazy image list
+  * `MainWindow` a main window with navigator
+  * `HamMainWindow` a main window with hamburger drawer
+  * `AudioNote` an audio recording component
+  * `BitmapLayersComposer` flash based image composer, works with a data provider with
+layout options. great for dynamic splash screens
+  * `BidiTextField` Bidirectional Text field for bitmap fonts. based on another repository i have published
 
 - a set of widgets
-  * `ListUpdateWidget`
-  * `SimpleLoader`
+  * `ListUpdateWidget` - a widget that hooks to a list to augment it with pull to refresh feature. 
+  * `SimpleLoader` - a simple rotating image
 
 ### Data
 * data tech
 
-  * `ImageStreamer`
-  * `SQLSerialData`
+  * `ImageStreamer` - use HTTP to ask for images, cache them, and get notified when they arrive
+  * `SQLSerialData` - a humble SQL lite ORM wrapper over serialized data structure
 
 * utilities
   * Serialization, Bitmap, Calendar and more utilities
