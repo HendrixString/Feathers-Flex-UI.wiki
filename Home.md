@@ -8,6 +8,7 @@ to your project, or import to your IDE of choice such as `Flash Builder 4.7`. We
 `Starling 1.5` and `Feathers 2` and at least version 15 of `Adobe AIR SDK`.
 
 ## Features
+### UI
 - a full set of core flexible components
   * `FlexLabel`
   * `FlexImage`
@@ -16,18 +17,21 @@ to your project, or import to your IDE of choice such as `Flash Builder 4.7`. We
   * `FlexList`
   * `FlexTextInput`
   * `DynamicTextInput`
+
 - a set of layout flexible components
   * `ActionBar`
   * `HGroup`
   * `VGroup`
   * `FlexTabBar`
   * `FlexTabBarC`
+
 - a set of dialog flexible components
   * `DatePickerDialog`
   * `TimePickerDialog`
   * `Dialog`
   * `WarningDialog`
   * `PopupLoader`
+
 - a set of extended flexible components
   * `PullDrawer`
   * `DatePicker`
@@ -43,3 +47,18 @@ to your project, or import to your IDE of choice such as `Flash Builder 4.7`. We
   * `MainWindow`
   * `HamMainWindow`
   * `AudioNote`
+  * `BitmapLayersComposer`
+  * `BidiTextField`
+
+- a set of widgets
+  * `ListUpdateWidget`
+  * `SimpleLoader`
+
+### Data
+* data tech
+
+  * `ImageStreamer`
+  * `SQLSerialData`
+
+* utilities
+  * Serialization, Bitmap, Calendar and more utilities
