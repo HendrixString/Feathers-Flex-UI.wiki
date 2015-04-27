@@ -14,9 +14,6 @@ to your project, or import to your IDE of choice such as `Flash Builder 4.7`. We
   * `FlexButton`
   * `FlexQuad`
   * `FlexList`, LabelList, SnapList, LazyList, MagnifyList
-  * `AnimatedControl`
-  * `DatePicker` and `DatePickerDialog`
-  * `TimePicker` and `TimePickerDialog`
   * `FlexTextInput`
   * `DynamicTextInput`
   * `FlexList`
@@ -29,7 +26,16 @@ to your project, or import to your IDE of choice such as `Flash Builder 4.7`. We
   * `FlexTabBar`
   * `FlexTabBarC`
 - a set of dialog flexible components
-  * `DatePicker` and `DatePickerDialog`
-  * `TimePicker` and `TimePickerDialog`
+  * `DatePickerDialog`
+  * `TimePickerDialog`
+  * `Dialog`
+  * `WarningDialog`
+  * `PopupLoader`
 - a set of extended flexible components
   * `PullDrawer`
+  * `DatePicker
+  * `TimePicker
+  * `ZoomContainer
+  * `NumberPicker`
+  * `AnimatedControl`
+  * `FlexPageIndicator`
